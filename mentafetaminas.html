@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Drogas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fdfdfd; /* fondo claro */
+            color: #333; /* texto principal */
+        }
+        .hamburger-icon {
+            display: block;
+            position: fixed;
+            top: 15px;
+            right: 15px;
+            z-index: 1000;
+            background: none;
+            border: none;
+            font-size: 30px;
+            cursor: pointer;
+            color: #b8f0ff; /* azul claro */
+        }
+        .menu-nav {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 250px;
+            height: 100%;
+            background-color: #9dd8f7;
+            z-index: 999;
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        .menu-nav.active {
+            transform: translateX(0);
+        }
+        .menu-nav ul {
+            list-style: none;
+            padding: 70px 0 0 0;
+            margin: 0;
+        }
+        .menu-nav li a {
+            display: block;
+            padding: 15px 20px;
+            text-decoration: none;
+            color: white;
+            border-bottom: 1px solid #81bfee; /* rojo más brillante */
+        }
+        .menu-nav li a:hover {
+            background-color: #66a7e6; /* efecto hover */
+        }
+        header {
+            background-color: #81bfee; /* rojo oscuro */
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+        img {
+            display: block;
+            margin: 20px auto;
+            max-width: 80%;
+            border-radius: 10px;
+        }
+        footer {
+            text-align: center;
+            background-color: #66a7e6; /* gris oscuro */
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>DROGAS Y SU CLASIFICACIÓN-MENTAFETAMINAS</h1>
+    </header>
+    <button id="menu-btn" class="hamburger-icon">☰</button>
+    <nav class="menu-nav" id="menu">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="clasificacion.html">Clasificación</a></li>
+            <li><a href="mentafetaminas.html">Mentafetaminas</a></li>
+            <li><a href="fentanilo.html">Fentanilo</a></li>
+            <li><a href="vapeadores.html">Vapeadores</a></li>
+            <li><a href="marihuana.html">Marihuana</a></li>
+            <li><a href="tabaco.html">Tabaco</a></li>
+            <li><a href="alcohol.html">Alcohol</a></li>
+            <li><a href="benzodiacepinas.html">Benzodiacepinas</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>¿Qué es?</h2>
+            <p>La metanfetamina es una de las drogas estimulantes más potentes que existen actualmente. Afecta el cerebro y ocasiona 
+                modificaciones en el cuerpo y la mente.</p>
+            <p>En los últimos años su consumo ha ido en aumento debido a que es barato para los que la consumen.</p>
+            <p>La metanfetamina es una droga sintética que se fabrica en laboratorios clandestinos. Se presenta en forma de polvo blanco, 
+                cristalino o en forma de pastillas. Se puede inhalar, fumar, inyectar o ingerir.</p>
+        <h2>Efectos</h2>
+            <P><strong>Físicos:</strong>Hay una sensación de euforia y la idea de tener mayor fuerza y velocidad. También, se tensan los 
+                músculos, se dilatan las pupilas y se acelera el ritmo cardiaco; aumenta la temperatura y la respiración se vuelve más agitada. 
+                Desaparece la sensación de hambre y cansancio. Hay síntomas físicos no deseados como náusea, sudoración, escalofríos y convulsiones.</P>
+            <p><strong>Psicológicos:</strong> Aumenta la sensación de confianza y valor. De igual forma, disminuye la capacidad de medir riesgos y estimula
+                 comportamientos impredecibles o violentos. Aparecen síntomas de hiperactividad, paranoia y psicosis; también aparecen episodios de ansiedad 
+                 y excitación. Es común que se tengan alucinaciones y adormecimiento en las extremidades, percibido como cosquilleo en la piel. El consumo de 
+                 metanfetamina genera desinhibición, manifiesta en conductas más arriesgadas, por ejemplo, en el ámbito sexual, al conducir vehículos y al usar 
+                 otras sustancias (como el alcohol), que se asocia a situaciones de confrontamiento y violencia.
+            <img src="menta.jpg" alt="Clasificación de las drogas">
+    </main>
+    <footer>
+        <p>Prevención de drogas</p>
+    </footer>
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+        menuBtn.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

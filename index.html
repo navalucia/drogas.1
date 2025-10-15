@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Drogas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fdfdfd; /* fondo claro */
+            color: #333; /* texto principal */
+        }
+        .hamburger-icon {
+            display: block;
+            position: fixed;
+            top: 15px;
+            right: 15px;
+            z-index: 1000;
+            background: none;
+            border: none;
+            font-size: 30px;
+            cursor: pointer;
+            color: #b8f0ff; /* azul claro */
+        }
+        .menu-nav {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 250px;
+            height: 100%;
+            background-color: #9dd8f7;
+            z-index: 999;
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        .menu-nav.active {
+            transform: translateX(0);
+        }
+        .menu-nav ul {
+            list-style: none;
+            padding: 70px 0 0 0;
+            margin: 0;
+        }
+        .menu-nav li a {
+            display: block;
+            padding: 15px 20px;
+            text-decoration: none;
+            color: white;
+            border-bottom: 1px solid #81bfee; /* rojo más brillante */
+        }
+        .menu-nav li a:hover {
+            background-color: #66a7e6; /* efecto hover */
+        }
+        header {
+            background-color: #81bfee; /* rojo oscuro */
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+        img {
+            display: block;
+            margin: 20px auto;
+            max-width: 80%;
+            border-radius: 10px;
+        }
+        footer {
+            text-align: center;
+            background-color: #66a7e6; /* gris oscuro */
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>DROGAS Y SU CLASIFICACIÓN</h1>
+    </header>
+    <button id="menu-btn" class="hamburger-icon">☰</button>
+    <nav class="menu-nav" id="menu">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="clasificacion.html">Clasificación</a></li>
+            <li><a href="mentafetaminas.html">Mentafetaminas</a></li>
+            <li><a href="fentanilo.html">Fentanilo</a></li>
+            <li><a href="vapeadores.html">Vapeadores</a></li>
+            <li><a href="marihuana.html">Marihuana</a></li>
+            <li><a href="tabaco.html">Tabaco</a></li>
+            <li><a href="alcohol.html">Alcohol</a></li>
+            <li><a href="benzodiacepinas.html">Benzodiacepinas</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>¿Qué son?</h2>
+            <p>La Organización Mundial de la Salud (OMS) define el término droga o sustancia psicoactiva como aquel 
+                compuesto de origen natural, semisintético o sintético que produce alguna modificación en una o más 
+                funciones en el organismo, sea cual sea la vía de administración.
+                Actualmente se clasifican por sus efectos en cuatro grandes familias:
+                • depresores
+                • estimulantes
+                • alucinógenos
+                • fármacos de uso médico
+            </p>
+            <img src="drogas.jpg" alt="Clasificación de las drogas">
+    </main>
+    <footer>
+        <p>Prevención de drogas</p>
+    </footer>
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+        menuBtn.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
